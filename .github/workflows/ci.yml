@@ -108,6 +108,12 @@ jobs:
           echo "The host did not answer within 60 seconds"; cat "$RUNNER_TEMP/sd.log"; exit 1
       - name: The OpenAPI description matches the golden file
         run: EOLENT_BASE_URL=http://localhost:8080 node scripts/openapi-golden.mjs check
+      - name: Seed the desk and walk through it (mail in, answer out, portal, rating, reports)
+        run: |
+          export EOLENT_BASE_URL=http://localhost:8080 EOLENT_SAMPLE_TOKENS_FILE="$RUNNER_TEMP/sd-tokens.env"
+          node scripts/seed.mjs
+          node scripts/seed.mjs
+          node scripts/check-walkthrough.mjs
       - name: The host's log
         if: failure()
         run: cat "$RUNNER_TEMP/sd.log"

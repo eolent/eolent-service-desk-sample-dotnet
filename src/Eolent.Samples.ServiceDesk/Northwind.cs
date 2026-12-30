@@ -28,6 +28,8 @@ internal static class Northwind
     [
         "Helpdesk.Tickets", "Helpdesk.Tickets.Read", "Helpdesk.Tickets.Create", "Helpdesk.Tickets.Update", "Helpdesk.Tickets.Reply", "Helpdesk.Tickets.Merge",
         "Helpdesk.Time.Manage", "Helpdesk.Articles", "Helpdesk.Views.Manage",
+        // Saved replies are rendered by the CRM for the agent who inserts one.
+        "Crm.Email", "Crm.Email.Send",
     ];
 
     private static readonly string[] Head =
