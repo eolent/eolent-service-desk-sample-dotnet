@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>Eolent.Samples.ServiceDesk</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Eolent.Audit" />
+    <PackageReference Include="Eolent.Crm" />
+    <PackageReference Include="Eolent.Files" />
+    <PackageReference Include="Eolent.Helpdesk" />
+    <PackageReference Include="Eolent.Identity" />
+    <PackageReference Include="Eolent.Jobs" />
+    <PackageReference Include="Eolent.Kernel.AspNetCore" />
+    <PackageReference Include="Eolent.Kernel.Data" />
+    <PackageReference Include="Eolent.Kernel.Data.PostgreSql" />
+    <PackageReference Include="Eolent.Kernel.Testing" />
+    <PackageReference Include="Eolent.Localization" />
+    <PackageReference Include="Eolent.Parties" />
+    <PackageReference Include="Eolent.Settings" />
+    <PackageReference Include="Eolent.Tenants" />
+  </ItemGroup>
+
+</Project>
